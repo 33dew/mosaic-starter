@@ -10,8 +10,8 @@
   },
   "devDependencies": {
     "@inertiajs/react": "^3.11.0",
-    "@mosaickit/client": "^1.0.0",
-    "@mosaickit/react": "^1.0.0",
+    "@mosaickit/client": "^1.1.0",
+    "@mosaickit/react": "^1.1.0",
     "@playwright/test": "^1.65.2",
     "@tanstack/react-query": "^5.108.5",
     "@tesseraui/react": "^1.0.1",
